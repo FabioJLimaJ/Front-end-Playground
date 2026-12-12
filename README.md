@@ -16,29 +16,6 @@ O projeto foi desenvolvido com o objetivo de aprimorar conhecimentos em Angular,
 
 ![Interface do Front-end Playground](screenshot/angular1.jpg)
 
-## Funcionalidades
-
-- Edição de código HTML, CSS e JavaScript em abas separadas.
-- Integração com Monaco Editor, editor de código utilizado no Visual Studio Code.
-- Destaque de sintaxe e tema escuro no editor.
-- Visualização do resultado em um iframe.
-- Atualização da prévia ao digitar no editor HTML e execução manual pelo botão **Rodar**.
-- Suporte ao Tailwind CSS na prévia por meio de CDN.
-- Interface desenvolvida com Angular Material e Tailwind CSS.
-
-## Tecnologias utilizadas
-
-| Tecnologia | Finalidade |
-| --- | --- |
-| Angular 21 | Framework da aplicação |
-| TypeScript | Linguagem de desenvolvimento |
-| Tailwind CSS 4 | Estilização da interface |
-| Angular Material | Componentes de interface |
-| Monaco Editor | Edição de código |
-| Angular Signals | Gerenciamento de estado reativo |
-| Docker | Empacotamento e distribuição da aplicação |
-| Nginx | Serviço dos arquivos estáticos em produção |
-
 ## Como executar o projeto
 
 ### Opção 1 — Docker
