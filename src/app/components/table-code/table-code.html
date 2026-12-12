@@ -8,7 +8,7 @@
             <img src="https://cdn.simpleicons.org/html5/E34F26" class="w-4 h-4 mr-2"> HTML
           </ng-template>
           <div class="h-[calc(100vh-160px)]">
-            <ngx-monaco-editor class="h-full w-full" [options]="htmlConfig" [(ngModel)]="htmlCode"></ngx-monaco-editor>
+            <ngx-monaco-editor class="h-full w-full" [options]="htmlConfig" [(ngModel)]="htmlCode" (keyup)="renderizarPreview()"></ngx-monaco-editor>
           </div>
         </mat-tab>
       </div>
